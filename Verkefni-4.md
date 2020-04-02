@@ -1,0 +1,5 @@
+Útgáfa `0.2-alpha` er önnur frumgerð The Quest for The Game. Sem fyrr býður leikurinn upp á að velja borð til að skoða og er hægt að komast aftur í aðalvalmynd með því að ýta á <kbd>esc</kbd> takkann á lyklaborðinu. Leikmaður sem sem fyrr hreyfður með <kbd>WASD</kbd> eða örvatökkunum. Álíka lítið er að gera í borðunum og í útgáfu `v0.1a` en það hefur ekki mikið bæst við í þessa útgáfu fyrir utan eitt nýtt borð (Yonas's Castle). Stórir hlutar virkni leiksins (t.d. cutscenes) eru í vinnslu og eru langt komin en þó ekki nógu langt komin til þess að hægt sé að láta það fylgja þessari útgáfu leiksins. Skjáupptöku af spilun þessarar útgáfu leiksins má finna [á YouTube](https://www.youtube.com/watch?v=CrswN_BxhLc).
+
+Sækja má spilanlega útgáfu leikjarins fyrir Windows og macOS í [Releases](https://github.com/haframjolk/the-quest-game/releases/tag/0.2-alpha).
+
+Tímayfirlit úr Clockify má nálgast undir [Tímastjórnun](https://github.com/haframjolk/the-quest-game/wiki/Tímastjórnun).
