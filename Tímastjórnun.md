@@ -6,3 +6,4 @@
 
 ## Verkefni 4
 * [Clockify yfirlit - Reyn Alpha](https://clockify.me/bookmarks/5e85d1b149d1693a9265e8ee)
+* [Clockify yfirlit - Birkir Arndal](https://clockify.me/bookmarks/5e88ec4c4df9d274e0fabdc0)
