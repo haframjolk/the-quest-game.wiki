@@ -13,3 +13,7 @@ http://creativecommons.org/licenses/by/3.0/
 
 ## Letur
 * [Press Start 2P](https://www.dafont.com/press-start-2p.font)
+
+## Tutorials
+* [How to make a Dialogue System in Unity](https://www.youtube.com/watch?v=_nRzoTzeyxU)
+* [Turn-Based Combat in Unity](https://www.youtube.com/watch?v=_1pz_ohupPs)
