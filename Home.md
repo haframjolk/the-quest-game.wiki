@@ -1,1 +1,1 @@
-Welcome to the the-quest-game wiki!
+Hér má finna ýmsar upplýsingar um The Quest for the Game og ferlið við sköpun þessa leiks.
