@@ -3,3 +3,5 @@
 Sem fyrr er leikmaður hreyfður með <kbd>WASD</kbd> tökkunum eða örvatökkunum á lyklaborðinu (eða vinstri stýripinnanum á Xbox One fjarstýringu þar sem hún virkar). Nú er `Interact`-takki kominn til sögunnar sem notaður er til að hraða á texta í `dialogue`-boxum eða sýna næstu setningu í slíku, og til að ná í hluti og tala við persónur sem hægt er að tala við. Hann er stilltur á <kbd>Z</kbd> á lyklaborði eða <kbd>A</kbd> á Xbox One fjarstýringu. Hægt er að pása leikinn með því að ýta á <kbd>esc</kbd> eða <kbd>&#9776;</kbd> á Xbox One fjarstýringu. Þaðan er hægt að loka honum með því að smella á `Exit`-takkann í horninu, eða halda áfram að spila með því að ýta aftur á sama takka og áður.
 
 Í aðalvalmynd er hægt að velja um að hefja leik (`Start`), hætta leik (`Quit`) eða fara í stillingar. Í stillingunum má stilla hvort leikurinn fylli skjáinn, og ef svo er ekki, hvaða upplausn eigi að nota.
+
+Tímayfirlit úr Clockify má sem fyrr nálgast undir [Tímastjórnun](T%C3%ADmastj%C3%B3rnun#verkefni-5).
