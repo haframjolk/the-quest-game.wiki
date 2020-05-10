@@ -6,6 +6,6 @@ Sem fyrr er leikmaður hreyfður með <kbd>WASD</kbd> tökkunum eða örvatökku
 
 Tímayfirlit úr Clockify má sem fyrr nálgast undir [Tímastjórnun](Tímastjórnun#verkefni-5) og má sjá hvaða verkeiningar tilheyrðu verkefni 5 undir [Milestones](https://github.com/haframjolk/the-quest-game/milestone/4).
 
-Vefur leiksins, sem hýstur er á GitHub Pages, er í vinnslu.
+Vefur leiksins er hýstur er á [GitHub Pages](https://haframjolk.github.io/the-quest-game/is/).
 
 Undir [Samantekt](Samantekt) má lesa um hvernig gekk með verkefnið og um útkomuna.
