@@ -4,6 +4,7 @@
 * [Roguelike Modern City frá Kenney](https://kenney.nl/assets/roguelike-modern-city)
 * Persónur og hlutir teiknaðir af Victori
 * [Turn-based combat sprites frá Brackeys](https://github.com/Brackeys/Turn-based-combat/tree/master/Turn-based%20combat/Assets/Sprites)
+* Ýmsar smámyndir og tákn teiknuð af Reyn Alpha
 
 ## Hljóð
 * Tónlist og hljóðeffektar eftir Birki
