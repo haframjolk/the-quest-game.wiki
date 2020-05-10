@@ -9,4 +9,5 @@
 * [Clockify yfirlit - Birkir Arndal](https://clockify.me/bookmarks/5e88ec4c4df9d274e0fabdc0)
 
 ## Verkefni 5
+* [Clockify yfirlit - Reyn Alpha](https://clockify.me/bookmarks/5eb3220cf1da3d2cc1f6a495)
 * [Clockify yfirlit - Victor Wahid](https://clockify.me/bookmarks/5eb16c9e9aed98552f4b5b12)
