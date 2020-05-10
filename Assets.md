@@ -11,7 +11,11 @@
 * Cut and Run Kevin MacLeod (incompetech.com)  
 Licensed under Creative Commons: By Attribution 3.0 License  
 http://creativecommons.org/licenses/by/3.0/
+* Batty McFaddin Kevin MacLeod (incompetech.com)  
+Licensed under Creative Commons: By Attribution 3.0 License  
+http://creativecommons.org/licenses/by/3.0/
 * Doorbell 2 (Final Cut Pro/iLife Sound Effect)
+* Dramatic Sound Effect (algengt hljóð)
 
 ## Letur
 * [Press Start 2P](https://www.dafont.com/press-start-2p.font)
