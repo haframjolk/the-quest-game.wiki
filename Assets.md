@@ -3,6 +3,7 @@
 * [Rogulike/RPG pack frá Kenney](https://kenney.nl/assets/roguelike-rpg-pack)
 * [Roguelike Modern City frá Kenney](https://kenney.nl/assets/roguelike-modern-city)
 * Persónur og hlutir teiknaðir af Victori
+* [Turn-based combat sprites frá Brackeys](https://github.com/Brackeys/Turn-based-combat/tree/master/Turn-based%20combat/Assets/Sprites)
 
 ## Hljóð
 * Tónlist og hljóðeffektar eftir Birki
@@ -15,5 +16,5 @@ http://creativecommons.org/licenses/by/3.0/
 * [Press Start 2P](https://www.dafont.com/press-start-2p.font)
 
 ## Tutorials
-* [How to make a Dialogue System in Unity](https://www.youtube.com/watch?v=_nRzoTzeyxU)
-* [Turn-Based Combat in Unity](https://www.youtube.com/watch?v=_1pz_ohupPs)
+* [How to make a Dialogue System in Unity (Brackeys)](https://www.youtube.com/watch?v=_nRzoTzeyxU)
+* [Turn-Based Combat in Unity (Brackeys)](https://www.youtube.com/watch?v=_1pz_ohupPs)
