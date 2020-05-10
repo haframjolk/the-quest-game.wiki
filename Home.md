@@ -1,1 +1,1 @@
-Hér má finna ýmsar upplýsingar um The Quest for the Game og ferlið við sköpun þessa leiks.
+Hér má finna ýmsar upplýsingar um The Quest for the Game og ferlið við sköpun þess leiks.
