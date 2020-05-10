@@ -4,4 +4,8 @@ Sem fyrr er leikmaður hreyfður með <kbd>WASD</kbd> tökkunum eða örvatökku
 
 Í aðalvalmynd er hægt að velja um að hefja leik (`Start`), hætta leik (`Quit`) eða fara í stillingar. Í stillingunum má stilla hvort leikurinn fylli skjáinn, og ef svo er ekki, hvaða upplausn eigi að nota.
 
-Tímayfirlit úr Clockify má sem fyrr nálgast undir [Tímastjórnun](T%C3%ADmastj%C3%B3rnun#verkefni-5).
+Tímayfirlit úr Clockify má sem fyrr nálgast undir [Tímastjórnun](Tímastjórnun#verkefni-5).
+
+Vefur leiksins, sem hýstur er á GitHub Pages, er í vinnslu.
+
+Undir [Samantekt](Samantekt) má lesa um hvernig gekk með verkefnið og um útkomuna.
